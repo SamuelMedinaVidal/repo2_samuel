@@ -1,1 +1,2 @@
+>>> FICHERO MODIFICADO EN SEGUNDA RAMA <<<
 Segunda línea del fichero.
